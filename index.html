@@ -21,11 +21,11 @@
     @media(max-width:620px){.wrap{width:calc(100% - 32px)}.nav{height:70px}.brand{font-size:16px}.brand-mark{width:26px;height:34px}.links{display:none;position:absolute;z-index:10;top:62px;left:0;right:0;padding:12px;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.links.open{display:flex;flex-direction:column;align-items:stretch;gap:0}.links.open a{padding:11px 10px;border-radius:9px}.links.open a:hover{background:#f5f3ff}.menu-toggle{display:grid}.nav-right{gap:7px}.lang{height:37px;padding:0 10px}.nav-right .button{padding:10px 13px;font-size:11px}.hero{padding:8px 0 22px}.hero-inner{grid-template-columns:1fr;gap:0;padding:41px 24px 25px;border-radius:23px}.hero h1{font-size:45px;letter-spacing:-2.7px;margin:19px 0 15px}.hero-copy>p{font-size:13px}.hero-actions{margin-top:21px}.hero-actions .button{font-size:11px;padding:12px 14px}.hero-visual{min-height:280px;margin-top:10px}.app-card{width:min(275px,88%);padding:14px}.halo{width:210px;height:210px}.float-chip{right:-2px;top:18px}.float-chip.bottom{left:-1px;bottom:16px}.trust{justify-content:center;flex-wrap:wrap;gap:14px 20px;padding:20px 0 25px}.trust-label{width:100%;max-width:none;text-align:center}.trust-item{font-size:9px}.section{padding:67px 0}.section-top{margin-bottom:24px}.section h2{letter-spacing:-1.2px}.section-top p{font-size:12px}.services{grid-template-columns:1fr;gap:10px}.service{min-height:0;padding:19px;display:grid;grid-template-columns:41px 1fr;column-gap:14px;align-items:center}.service-icon{grid-row:1/3;margin:0}.service h3{align-self:end;margin:0 0 3px}.service p{align-self:start}.service-arrow{right:16px;top:16px}.service-dialog{padding:24px 20px}.strength-card{min-height:205px}.purpose-card{min-height:225px;padding:23px 22px}.purpose-card h3{font-size:21px}.purpose-grid{grid-template-columns:1fr;gap:10px}.about{grid-template-columns:1fr;gap:17px;padding:25px 21px}.about-side{gap:8px}.about-point{padding:14px}.about-point b{font-size:19px}.about-point span{font-size:9px}.contact{padding:0 0 53px}.contact-box{align-items:flex-start;flex-direction:column;padding:27px 22px;gap:18px}.contact-box h2{font-size:29px}.contact-actions{width:100%}.contact-actions .button{flex:1;padding:12px 11px}.contact-details{gap:7px;margin-top:13px}.contact-details a,.contact-details span{font-size:9px;padding:6px 8px}.footer-main{align-items:flex-start;flex-direction:column;gap:4px}.footer-main p{margin:0}.footer-bottom{font-size:9px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
-</head>
+<link rel="stylesheet" href="portfolio.css"></head>
 <body>
   <header class="wrap nav">
     <a class="brand" href="#home" aria-label="Softiesinfotech home"><span class="brand-mark"><img src="softiesinfotech-mark.png" alt=""></span><span class="brand-name">Softies<span>infotech</span></span></a>
-    <nav class="links" id="main-menu" aria-label="Main navigation"><a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a><a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></nav>
+    <nav class="links" id="main-menu" aria-label="Main navigation"><a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a><a href="#portfolio" data-en="Portfolio" data-ta="போர்ட்ஃபோலியோ">Portfolio</a><a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></nav>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu"><span></span><span></span></button>
     <div class="nav-right"><button class="lang" id="lang" type="button">தமிழ்</button><a class="button" href="#contact" data-en="Let's talk ↗" data-ta="பேசலாம் ↗">Let's talk ↗</a></div>
   </header>
@@ -49,6 +49,24 @@
         <a class="service" href="#contact" data-service="custom" aria-haspopup="dialog"><span class="service-icon">✳</span><h3 data-en="Made for your idea" data-ta="உங்கள் யோசனைக்கான தனிப்பயன் தீர்வு">Made for your idea</h3><p data-en="Have a different problem to solve? Let's shape the right solution together." data-ta="வேறு தேவையா? உங்களுக்கு ஏற்ற தீர்வை இணைந்து உருவாக்கலாம்.">Have a different problem to solve? Let's shape the right solution together.</p><span class="service-arrow">↗</span></a>
       </div>
     </section>
+    <section class="wrap section pf-section" id="portfolio">
+      <div class="section-top">
+        <div class="section-intro"><span class="kicker" data-en="Portfolio" data-ta="போர்ட்ஃபோலியோ">Portfolio</span><h2 data-en="Explore our sample designs." data-ta="எங்கள் மாதிரி வடிவமைப்புகளைப் பாருங்கள்.">Explore our sample designs.</h2></div>
+        <p data-en="Open a concept to explore its screens and features." data-ta="திரைகளையும் வசதிகளையும் காண ஒரு மாதிரியைத் திறக்கவும்.">Open a concept to explore its screens and features.</p>
+      </div>
+      <div class="pf-grid" id="portfolio-grid"></div>
+    </section>
+    <dialog class="pf-dialog" id="portfolio-dialog" aria-labelledby="portfolio-title">
+      <button type="button" class="pf-dialog-close" id="portfolio-close" aria-label="Close portfolio preview">×</button>
+      <div id="portfolio-art"></div>
+      <div class="pf-dialog-body">
+        <span class="pf-tag" id="portfolio-tag"></span><h2 id="portfolio-title"></h2><p id="portfolio-description"></p>
+        <div class="pf-tabs" id="portfolio-tabs" aria-label="Sample screens"></div>
+        <div class="pf-dialog-points" id="portfolio-points"></div>
+        <a class="button" id="portfolio-contact" href="#contact" data-en="Discuss a project ↗" data-ta="திட்டம் பற்றி பேசலாம் ↗">Discuss a project ↗</a>
+        <div class="pf-nav"><button type="button" id="portfolio-prev" data-en="← Previous" data-ta="← முந்தையது">← Previous</button><span id="portfolio-count" class="pf-sample-note" aria-live="polite"></span><button type="button" id="portfolio-next" data-en="Next →" data-ta="அடுத்தது →">Next →</button></div>
+      </div>
+    </dialog>
     <section class="wrap section" id="about">
       <div class="section-top"><div class="section-intro"><span class="kicker" data-en="Why Softiesinfotech" data-ta="ஏன் Softiesinfotech">Why Softiesinfotech</span><h2 data-en="Tech that fits your work." data-ta="உங்கள் பணிக்கேற்ற தொழில்நுட்பம்.">Tech that fits your work.</h2></div><p data-en="Practical solutions, personal support." data-ta="பயனுள்ள தீர்வுகள். தனிப்பட்ட ஆதரவு.">Practical solutions, personal support.</p></div>
       <div class="strength-grid">
@@ -89,5 +107,5 @@
     mainMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainMenu.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open menu");}));
     document.getElementById('year').textContent=new Date().getFullYear();
   </script>
-</body>
+<script src="portfolio.js"></script></body>
 </html>
